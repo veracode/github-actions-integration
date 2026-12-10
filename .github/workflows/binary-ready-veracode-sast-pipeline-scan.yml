@@ -31,7 +31,7 @@ jobs:
     steps:
       - name: Verify Veracode API credentials
         id: verify_api_creds
-        uses: veracode/github-actions-integration-helper@v0.1.12
+        uses: veracode/github-actions-integration-helper@v0.1.13
         with:
           action: validateVeracodeApiCreds
           token: ${{ github.event.client_payload.token }}
@@ -44,7 +44,7 @@ jobs:
       - name: Verify Policy name
         id: verify_policy_name
         if: success()
-        uses: veracode/github-actions-integration-helper@v0.1.12
+        uses: veracode/github-actions-integration-helper@v0.1.13
         with:
           action: validatePolicyName
           token: ${{ github.event.client_payload.token }}
@@ -141,7 +141,7 @@ jobs:
       - name: Veracode Pipeline Results
         if: always()
         id: prepare-results
-        uses: veracode/github-actions-integration-helper@v0.1.12
+        uses: veracode/github-actions-integration-helper@v0.1.13
         with:
           action: 'preparePipelineResults'
           token: ${{ github.event.client_payload.token }}

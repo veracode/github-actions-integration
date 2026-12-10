@@ -107,7 +107,7 @@ jobs:
       - name: Veracode Policy Results
         id: prepare-results
         if: always()
-        uses: veracode/github-actions-integration-helper@v0.1.12
+        uses: veracode/github-actions-integration-helper@v0.1.13
         with:
           action: 'preparePolicyResults'
           token: ${{ inputs.token }}
@@ -128,7 +128,7 @@ jobs:
     if: ${{ github.event.client_payload.user_config.sandbox_scan.execute_remove_sandbox_action && always() }}
     name: Remove Sandbox
     steps:
-      - uses: veracode/github-actions-integration-helper@v0.1.12
+      - uses: veracode/github-actions-integration-helper@v0.1.13
         with:
           action: 'removeSandbox'
           vid: ${{ secrets.VERACODE_API_ID }}
