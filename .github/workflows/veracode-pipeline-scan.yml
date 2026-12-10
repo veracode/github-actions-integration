@@ -131,7 +131,7 @@ jobs:
       - name: Veracode Pipeline Results
         if: always()
         id: prepare-results
-        uses: veracode/github-actions-integration-helper@v0.1.12
+        uses: veracode/github-actions-integration-helper@v0.1.13
         with:
           action: 'preparePipelineResults'
           token: ${{ inputs.token }}
